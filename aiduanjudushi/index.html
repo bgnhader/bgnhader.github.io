@@ -1,0 +1,964 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI短剧都市丽人_女性职场情感短剧_AI短剧制作平台</title>
+<meta name="description" content="AI短剧都市丽人聚焦女性职场与情感故事，提供AI短剧策划、制作与分发服务，每日更新都市丽人题材AI短剧资讯与作品点评。">
+<meta name="keywords" content="AI短剧都市丽人,都市丽人短剧,女性短剧,AI短剧平台">
+<meta name="theme-color" content="#1f2f4b">
+<link rel="canonical" href="https://www.example-ai-drama.cn/">
+<meta property="og:title" content="AI短剧都市丽人_女性职场情感短剧_AI短剧制作平台">
+<meta property="og:description" content="AI短剧都市丽人聚焦女性职场与情感故事，提供AI短剧策划、制作与分发服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f2f4b;
+  --brand-2:#3d5a80;
+  --accent:#d9466f;
+  --accent-soft:#fdeef2;
+  --ink:#1b2331;
+  --ink-2:#4a566b;
+  --line:#e2e7f0;
+  --surface:#f6f8fc;
+  --white:#ffffff;
+  --gold:#c8952e;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,47,75,.10);
+  --shadow-lg:0 18px 46px rgba(31,47,75,.16);
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;font-family:var(--font);color:var(--ink);background:var(--white);
+  line-height:1.75;font-size:clamp(15px,.95rem + .15vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;font-weight:800;letter-spacing:.01em;}
+p{margin:0 0 1em;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+
+/* ---------- 顶部提示条 ---------- */
+.topbar{
+  background:linear-gradient(90deg,var(--brand),var(--brand-2));
+  color:#eaf0fb;font-size:.82rem;text-align:center;padding:.45rem 1rem;
+  letter-spacing:.03em;
+}
+.topbar b{color:#ffd6a5;font-weight:700;}
+
+/* ---------- 头部导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;justify-content:space-between;
+}
+.logo{
+  font-size:clamp(1.05rem,1.6vw,1.3rem);font-weight:900;letter-spacing:-.01em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:linear-gradient(140deg,var(--accent),#ff9db8);flex:0 0 auto;
+  box-shadow:0 0 0 4px var(--accent-soft);
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;color:var(--brand);font-size:1.05rem;
+}
+.nav ul{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap;}
+.nav a{
+  display:block;padding:.45rem .72rem;border-radius:10px;font-size:.92rem;
+  color:var(--ink-2);font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--surface);color:var(--brand);}
+.nav a.is-active{color:var(--accent);background:var(--accent-soft);}
+.header-cta{
+  background:var(--accent);color:#fff;border:none;padding:.58rem 1.05rem;
+  border-radius:999px;font-weight:700;font-size:.9rem;
+  box-shadow:0 6px 16px rgba(217,70,111,.3);transition:transform .18s,box-shadow .18s;
+  white-space:nowrap;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(217,70,111,.38);}
+
+/* ---------- 通用容器 ---------- */
+.wrap{max-width:1200px;margin:0 auto;padding:0 1.1rem;}
+section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.eyebrow{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.16em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.7rem;
+  background:var(--accent-soft);padding:.28rem .7rem;border-radius:999px;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2.05rem);color:var(--brand);}
+.section-head p{color:var(--ink-2);margin-bottom:0;}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(217,70,111,.16),transparent 60%),
+    radial-gradient(700px 420px at 8% 110%,rgba(61,90,128,.18),transparent 62%),
+    linear-gradient(160deg,#f8faff,#eef3fb);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.2rem,5vw,4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
+  gap:clamp(1.5rem,4vw,3.2rem);align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,3rem);color:var(--brand);margin-bottom:.5em;
+}
+.hero h1 span{color:var(--accent);}
+.hero .lead{font-size:clamp(1rem,1.3vw,1.12rem);color:var(--ink-2);max-width:38em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.72rem 1.5rem;font-weight:700;font-size:.95rem;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,47,75,.26);}
+.btn-primary:hover{transform:translateY(-2px);background:#16233b;}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2);transform:translateY(-2px);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem;margin-top:2.2rem;
+  border-top:1px solid var(--line);padding-top:1.4rem;max-width:520px;
+}
+.stat b{display:block;font-size:clamp(1.2rem,2.2vw,1.7rem);color:var(--brand);line-height:1.1;}
+.stat span{font-size:.8rem;color:var(--ink-2);letter-spacing:.02em;}
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:22px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;bottom:-14px;left:clamp(.6rem,3vw,1.6rem);
+  background:#fff;border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);
+  display:flex;align-items:center;gap:.6rem;font-size:.84rem;font-weight:700;color:var(--brand);
+  border:1px solid var(--line);
+}
+.hero-badge i{
+  width:.55rem;height:.55rem;border-radius:50%;background:#22a06b;display:inline-block;
+  box-shadow:0 0 0 4px rgba(34,160,107,.18);animation:pulse 2.4s infinite;
+}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+
+/* ---------- 数据条 ---------- */
+.metrics{background:var(--brand);color:#dfe7f5;padding:clamp(1.6rem,3vw,2.2rem) 0;}
+.metrics-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem;text-align:center;}
+.metrics-grid b{display:block;font-size:clamp(1.3rem,2.6vw,2rem);color:#fff;line-height:1.15;}
+.metrics-grid span{font-size:.82rem;letter-spacing:.05em;color:#a9bcd9;}
+
+/* ---------- 作品网格 ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.6rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font-size:.86rem;font-weight:700;
+  transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{position:relative;flex:1 1 220px;max-width:320px;}
+.search-box input{
+  width:100%;border:1px solid var(--line);border-radius:999px;
+  padding:.62rem 1rem .62rem 2.4rem;font-size:.9rem;color:var(--ink);
+  background:#fff;transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(61,90,128,.12);}
+.search-box::before{
+  content:"⌕";position:absolute;left:.95rem;top:50%;transform:translateY(-50%);
+  color:var(--ink-2);font-size:1.05rem;line-height:1;
+}
+.card-grid{
+  display:grid;gap:clamp(1rem,2vw,1.5rem);
+  grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));
+}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#cfd9ec;
+}
+.card.hide{display:none;}
+.card-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--surface);}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-thumb img{transform:scale(1.06);}
+.card-pill{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,47,75,.86);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.24rem .62rem;border-radius:999px;letter-spacing:.03em;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.03rem;color:var(--brand);margin:0;}
+.card-body p{font-size:.88rem;color:var(--ink-2);margin:0;flex:1;}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;
+  font-size:.78rem;color:#7b8698;border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.2rem;
+}
+.heart{
+  border:none;background:var(--surface);color:var(--ink-2);border-radius:999px;
+  padding:.28rem .7rem;font-size:.78rem;font-weight:700;display:inline-flex;gap:.3rem;align-items:center;
+  transition:all .2s;
+}
+.heart:hover{background:var(--accent-soft);color:var(--accent);}
+.heart[aria-pressed="true"]{background:var(--accent);color:#fff;}
+.bookmark{
+  border:none;background:transparent;color:var(--ink-2);font-size:.78rem;font-weight:700;
+  display:inline-flex;gap:.28rem;align-items:center;
+}
+.bookmark[aria-pressed="true"]{color:var(--gold);}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--surface);
+}
+.count-tip{font-size:.82rem;color:#7b8698;}
+
+/* ---------- 解析区 ---------- */
+.analysis{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.analysis-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(1rem,2.4vw,1.8rem);}
+.analysis-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.analysis-item:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.analysis-item .num{
+  font-size:.78rem;font-weight:900;color:var(--accent);letter-spacing:.14em;display:block;margin-bottom:.6rem;
+}
+.analysis-item h3{font-size:1.08rem;color:var(--brand);}
+.analysis-item p{font-size:.9rem;color:var(--ink-2);margin-bottom:0;}
+
+/* ---------- 流程 ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:1.1rem;counter-reset:step;}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:12px;padding:1.2rem 1.2rem 1.2rem 1.3rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.step::before{
+  counter-increment:step;content:counter(step);
+  font-size:.78rem;font-weight:900;color:var(--brand-2);
+  display:inline-block;margin-bottom:.45rem;letter-spacing:.1em;
+}
+.step h3{font-size:1rem;color:var(--brand);margin-bottom:.35rem;}
+.step p{font-size:.87rem;color:var(--ink-2);margin:0;}
+
+/* ---------- 资讯列表 ---------- */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  display:grid;grid-template-columns:120px 1fr;gap:1.1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem;
+  transition:border-color .2s,transform .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#cfd9ec;transform:translateX(4px);box-shadow:var(--shadow);}
+.news-item img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.news-item time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.04em;}
+.news-item h3{font-size:1rem;color:var(--brand);margin:.25rem 0;}
+.news-item p{font-size:.87rem;color:var(--ink-2);margin:0;}
+
+/* ---------- FAQ ---------- */
+.faq{background:linear-gradient(180deg,#fff,var(--surface));}
+.faq-list{display:grid;gap:.8rem;max-width:860px;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;
+  padding:1rem 3rem 1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--brand);
+  position:relative;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  font-size:1.2rem;color:var(--accent);font-weight:800;transition:transform .25s;
+}
+.faq-item.open .faq-q::after{content:"–";transform:translateY(-50%) rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.1rem 1.1rem;margin:0;font-size:.9rem;color:var(--ink-2);}
+.faq-item.open .faq-a{max-height:340px;}
+
+/* ---------- 联系/订阅 ---------- */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand),#32476b);color:#e6edfa;
+  border-radius:22px;padding:clamp(1.8rem,4vw,3rem);display:grid;gap:1.4rem;
+  grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;
+}
+.subscribe h2{color:#fff;font-size:clamp(1.3rem,2.4vw,1.9rem);margin-bottom:.5rem;}
+.subscribe p{color:#b9c8e2;margin-bottom:0;font-size:.92rem;}
+.sub-form{display:flex;flex-wrap:wrap;gap:.6rem;}
+.sub-form input{
+  flex:1 1 180px;border-radius:999px;border:1px solid rgba(255,255,255,.24);
+  background:rgba(255,255,255,.09);color:#fff;padding:.72rem 1.1rem;font-size:.92rem;
+}
+.sub-form input::placeholder{color:#a8b8d4;}
+.sub-form input:focus{outline:none;border-color:#ffd6a5;background:rgba(255,255,255,.14);}
+.sub-form button{
+  border:none;border-radius:999px;background:#ffd6a5;color:#2a3a56;
+  font-weight:800;padding:.72rem 1.4rem;transition:transform .18s,background .2s;
+}
+.sub-form button:hover{transform:translateY(-2px);background:#ffe4c2;}
+
+/* ---------- 页脚 ---------- */
+footer{background:#0f1829;color:#94a4c0;padding:clamp(2rem,4vw,3rem) 0 1.4rem;font-size:.88rem;}
+.footer-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));
+  gap:1.6rem;padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.09);
+}
+.footer-grid h3{color:#fff;font-size:.95rem;margin-bottom:.8rem;}
+.footer-grid li{margin-bottom:.45rem;}
+.footer-grid a:hover{color:#ffd6a5;}
+.footer-brand .logo{color:#fff;}
+.footer-brand p{margin-top:.7rem;color:#8598b6;font-size:.85rem;}
+.footer-bottom{
+  padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.8rem;color:#6d7f9c;
+}
+
+/* ---------- 悬浮工具 ---------- */
+.float-tools{position:fixed;right:1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.55rem;z-index:70;}
+.float-btn{
+  width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);font-size:1rem;box-shadow:var(--shadow);
+  display:grid;place-items:center;transition:transform .2s,background .2s,color .2s;
+}
+.float-btn:hover{transform:translateY(-3px);background:var(--brand);color:#fff;}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:rgba(31,47,75,.95);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.86rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;z-index:90;box-shadow:var(--shadow-lg);
+  max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-visual{order:-1;}
+  .metrics-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem;}
+  .subscribe{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav.open{max-height:420px;}
+  .nav ul{flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.15rem;}
+  .nav a{padding:.7rem .8rem;}
+  .header-cta{display:none;}
+  .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;}
+  .news-item{grid-template-columns:1fr;}
+  .news-item img{aspect-ratio:16/9;}
+  .float-tools{right:.7rem;bottom:.9rem;}
+  .float-btn{width:2.5rem;height:2.5rem;}
+}
+@media (max-width:480px){
+  .metrics-grid{grid-template-columns:1fr 1fr;}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"AI短剧都市丽人",
+  "alternateName":"AI短剧都市丽人制作平台",
+  "url":"https://www.example-ai-drama.cn/",
+  "description":"专注女性职场与情感题材的AI短剧策划、制作与分发平台，每日更新都市丽人短剧资讯与点评。",
+  "foundingDate":"2023",
+  "areaServed":"中国大陆",
+  "knowsAbout":["AI短剧都市丽人","都市丽人短剧","女性职场短剧","AI短剧制作"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"内容合作",
+    "email":"hello@example-ai-drama.cn",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">今日更新 <b>AI短剧都市丽人</b> 新作 6 部 · 都市丽人短剧榜单每日刷新 · 2026 年 12 月 24 日</div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="AI短剧都市丽人 首页"><span class="dot" aria-hidden="true"></span>AI短剧都市丽人</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">热门作品</a></li>
+        <li><a href="#analysis">题材解析</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" type="button" id="shareTop">分享本页</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">AI 内容创作 · 女性叙事</span>
+        <h1 id="hero-title"><span>AI短剧都市丽人</span>：把职场与情感写成会发光的短剧</h1>
+        <p class="lead">AI短剧都市丽人是一个聚焦女性职场、情感与成长的AI短剧内容平台。我们以女性视角组稿，用轻量化的AI制作流程，把都市丽人的真实处境浓缩成一集三分钟的完整故事，同时提供选题策划、剧本打磨、角色设定与分发建议。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看本期推荐</a>
+          <a class="btn btn-ghost" href="#process">了解制作流程</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>640+</b><span>已上线短剧</span></div>
+          <div class="stat"><b>2.8亿</b><span>累计播放量</span></div>
+          <div class="stat"><b>12万</b><span>创作者社群</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1000&q=80" alt="都市丽人题材AI短剧中的职业女性主角站在城市写字楼前" width="1000" height="750" loading="eager">
+        <div class="hero-badge"><i aria-hidden="true"></i>本期都市丽人短剧热度上升中</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="metrics" aria-label="平台数据概览">
+    <div class="wrap metrics-grid">
+      <div><b>96%</b><span>AI分镜可用率</span></div>
+      <div><b>72小时</b><span>单集平均交付</span></div>
+      <div><b>380万</b><span>单部最高播放</span></div>
+      <div><b>45位</b><span>签约女性编剧</span></div>
+    </div>
+  </div>
+
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">本期作品库</span>
+        <h2 id="works-title">AI短剧都市丽人热门选题精选</h2>
+        <p>下面这些作品均由平台编辑部与签约编剧共同打磨，覆盖职场博弈、创业逆袭、亲密关系、母女和解等高频都市丽人叙事方向，可按标签筛选或直接搜索剧名。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" role="group" aria-label="题材筛选">
+          <button class="tag-btn" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag-btn" type="button" data-tag="职场" aria-pressed="false">职场</button>
+          <button class="tag-btn" type="button" data-tag="情感" aria-pressed="false">情感</button>
+          <button class="tag-btn" type="button" data-tag="创业" aria-pressed="false">创业</button>
+          <button class="tag-btn" type="button" data-tag="成长" aria-pressed="false">成长</button>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索短剧</label>
+          <input id="searchInput" type="search" placeholder="搜索剧名或关键词" autocomplete="off">
+        </div>
+      </div>
+      <p class="count-tip" id="countTip" aria-live="polite">共显示 6 部作品</p>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-tags="职场,成长">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=80" alt="AI短剧《第二份简历》中的都市丽人团队在会议室讨论方案" loading="lazy" width="700" height="438">
+            <span class="card-pill">职场逆袭</span>
+          </div>
+          <div class="card-body">
+            <h3>《第二份简历》</h3>
+            <p>被裁员的三十岁产品经理用一份隐藏了年龄的简历重返赛道，却在入职第一天遇见自己的旧部下。三分钟一集的节奏里，藏着都市丽人对职业尊严的重新定义。</p>
+            <div class="card-meta">
+              <span>第 1 集 · 3 分 12 秒</span>
+              <span>
+                <button class="heart" type="button" aria-pressed="false" data-likes="1284">♡ <span class="num">1284</span></button>
+                <button class="bookmark" type="button" aria-pressed="false" aria-label="收藏《第二份简历》">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="情感">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1516726817505-f5ed825624d8?auto=format&fit=crop&w=700&q=80" alt="AI短剧都市丽人情感题材作品中的女性主角在傍晚街头独行" loading="lazy" width="700" height="438">
+            <span class="card-pill">亲密关系</span>
+          </div>
+          <div class="card-body">
+            <h3>《十点之后不接电话》</h3>
+            <p>一位习惯深夜加班的都市丽人给自己定下规矩：十点之后不接任何人的电话。直到那个号码连续响了三晚。作品用极简场景讨论亲密关系里的边界感。</p>
+            <div class="card-meta">
+              <span>第 1 集 · 2 分 48 秒</span>
+              <span>
+                <button class="heart" type="button" aria-pressed="false" data-likes="962">♡ <span class="num">962</span></button>
+                <button class="bookmark" type="button" aria-pressed="false" aria-label="收藏《十点之后不接电话》">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="创业,职场">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=700&q=80" alt="创业题材AI短剧中的女性创始人和团队在小办公室路演" loading="lazy" width="700" height="438">
+            <span class="card-pill">女性创业</span>
+          </div>
+          <div class="card-body">
+            <h3>《九平米办公室》</h3>
+            <p>三个人、九平米、一台二手咖啡机。都市丽人创业者把第一家门店开在写字楼夹层，用一年时间证明小店也能撑起一家人的底气。</p>
+            <div class="card-meta">
+              <span>第 1 集 · 3 分 05 秒</span>
+              <span>
+                <button class="heart" type="button" aria-pressed="false" data-likes="743">♡ <span class="num">743</span></button>
+                <button class="bookmark" type="button" aria-pressed="false" aria-label="收藏《九平米办公室》">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="成长,情感">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=80" alt="成长题材AI短剧都市丽人作品中的女性主角肖像特写" loading="lazy" width="700" height="438">
+            <span class="card-pill">自我成长</span>
+          </div>
+          <div class="card-body">
+            <h3>《三十岁的重修课》</h3>
+            <p>她报名了夜校的油画课，只为在下班后拥有一段完全属于自己的时间。画室里遇见的人和事，让她重新看见被工作压住的自己。</p>
+            <div class="card-meta">
+              <span>第 1 集 · 3 分 20 秒</span>
+              <span>
+                <button class="heart" type="button" aria-pressed="false" data-likes="611">♡ <span class="num">611</span></button>
+                <button class="bookmark" type="button" aria-pressed="false" aria-label="收藏《三十岁的重修课》">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="职场,情感">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=700&q=80" alt="AI短剧都市丽人中两位女同事在工位旁交换文件" loading="lazy" width="700" height="438">
+            <span class="card-pill">双女主</span>
+          </div>
+          <div class="card-body">
+            <h3>《同一张客户名单》</h3>
+            <p>两位业绩第一的都市丽人被要求只留一个名额。竞争从客户名单开始，却在一场意外的客户投诉里，变成了彼此的后盾。</p>
+            <div class="card-meta">
+              <span>第 1 集 · 2 分 55 秒</span>
+              <span>
+                <button class="heart" type="button" aria-pressed="false" data-likes="878">♡ <span class="num">878</span></button>
+                <button class="bookmark" type="button" aria-pressed="false" aria-label="收藏《同一张客户名单》">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="情感,成长">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=80" alt="AI短剧都市丽人母女题材作品中女性在窗边通电话" loading="lazy" width="700" height="438">
+            <span class="card-pill">母女和解</span>
+          </div>
+          <div class="card-body">
+            <h3>《妈妈的第三条语音》</h3>
+            <p>母女之间永远隔着一条没发出去的语音。都市丽人主角在搬家时翻出旧手机，才听见母亲藏了十年的那句真心话。</p>
+            <div class="card-meta">
+              <span>第 1 集 · 3 分 30 秒</span>
+              <span>
+                <button class="heart" type="button" aria-pressed="false" data-likes="1035">♡ <span class="num">1035</span></button>
+                <button class="bookmark" type="button" aria-pressed="false" aria-label="收藏《妈妈的第三条语音》">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-tip hide" id="emptyTip" style="display:none">没有找到匹配的作品，试试更换标签或搜索其他关键词。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="analysis" class="analysis" aria-labelledby="analysis-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">题材解析</span>
+        <h2 id="analysis-title">为什么都市丽人是AI短剧最稳定的叙事母题</h2>
+        <p>女性观众早已不满足于被拯救的剧本。AI短剧都市丽人选择把镜头对准具体的、有职业身份的女性，让故事的转折来自她们自己的选择，这也是我们在策划阶段反复强调的三条原则。</p>
+      </div>
+      <div class="analysis-grid">
+        <article class="analysis-item">
+          <span class="num">01 / 身份真实</span>
+          <h3>先有职业，再有情绪</h3>
+          <p>都市丽人的困境往往来自具体的岗位职责：续签的合同、临时的加班、被挤占的午休。用行业细节代替空泛的煽情，观众才愿意跟着角色一起呼吸。</p>
+        </article>
+        <article class="analysis-item">
+          <span class="num">02 / 冲突短促</span>
+          <h3>三十秒里必须有一次选择</h3>
+          <p>短剧的节奏决定了它不能铺陈太久。我们把每一集压缩成一个明确的抉择点：接还是拒绝、说还是沉默、留下还是离开，让情绪在短时间里完成起落。</p>
+        </article>
+        <article class="analysis-item">
+          <span class="num">03 / 结尾向上</span>
+          <h3>成长不是奇迹，是可执行的一步</h3>
+          <p>我们要求每部都市丽人短剧的结尾落在可执行的动作上：递出一份方案、拨出一个电话、签下一份协议。观众看完能带走一点确定感，而不是只留下眼泪。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">制作流程</span>
+        <h2 id="process-title">一部AI短剧都市丽人作品如何从选题走到上线</h2>
+        <p>从一句话梗概到一集成片，平台把制作拆成五道可复用的工序，让创作者可以专注在故事本身。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选题立项</h3>
+          <p>围绕都市丽人的真实处境提炼一句话故事，确认题材标签与目标受众。</p>
+        </article>
+        <article class="step">
+          <h3>剧本磨稿</h3>
+          <p>由签约编剧完成三分钟闭环剧本，标注每一个情绪转折与台词重音。</p>
+        </article>
+        <article class="step">
+          <h3>角色设定</h3>
+          <p>输出人物形象参考与服装造型，确保跨集角色一致，避免观众出戏。</p>
+        </article>
+        <article class="step">
+          <h3>AI生成与分镜</h3>
+          <p>按分镜逐镜生成画面，配合运镜与转场，保证画面节奏与剧本情绪对齐。</p>
+        </article>
+        <article class="step">
+          <h3>配音配乐与上线</h3>
+          <p>完成女声配音、音效与混音，输出多平台规格并同步发布排期。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">行业资讯</span>
+        <h2 id="news-title">本周AI短剧都市丽人动态速览</h2>
+        <p>短内容赛道的更新速度很快，以下为平台编辑部整理的近期观察，帮助创作者了解都市丽人题材的走向。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=420&q=80" alt="都市丽人题材短剧编辑团队围坐讨论剧本" loading="lazy" width="420" height="315">
+          <div>
+            <time datetime="2026-12-22">2026 年 12 月 22 日</time>
+            <h3>职场女性题材的完播率继续领跑</h3>
+            <p>平台数据观察到，带明确职业身份的都市丽人短剧，前三集完播率明显高于泛情感题材，观众更愿意为真实的行业细节停留。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=420&q=80" alt="AI短剧制作团队在屏幕上检查角色设定" loading="lazy" width="420" height="315">
+          <div>
+            <time datetime="2026-12-19">2026 年 12 月 19 日</time>
+            <h3>角色一致性工具更新，跨集造型更稳定</h3>
+            <p>平台升级了角色参考工作流，同一位都市丽人主角在不同场景中的发型、妆容与服装细节可保持连贯，长线连载的观感显著提升。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=420&q=80" alt="都市丽人主角在傍晚城市天台上结束一天的拍摄" loading="lazy" width="420" height="315">
+          <div>
+            <time datetime="2026-12-15">2026 年 12 月 15 日</time>
+            <h3>AI短剧都市丽人创作营启动第二期招募</h3>
+            <p>面向女性创作者开放六十个名额，提供选题诊断、剧本陪跑与首批流量扶持，重点征集创业、职场与母女关系三个方向的故事。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于AI短剧都市丽人的六个疑问</h2>
+        <p>点击问题查看答案，内容会随平台规则更新。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">AI短剧都市丽人适合哪些创作者参与？</button>
+          <div class="faq-a"><p>任何对女性叙事有表达欲的创作者都可以参与。平台更看重故事里的真实处境，而不是设备条件。编剧、剪辑、配音与视觉设计岗位都在持续招募中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一集都市丽人短剧的标准时长是多少？</button>
+          <div class="faq-a"><p>建议控制在两分半到三分半之间，确保在通勤、午休等碎片时间里能完整看完，同时保留至少一次清晰的情绪转折。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">剧本必须自己原创吗？</button>
+          <div class="faq-a"><p>平台鼓励原创。改编真实经历时需注意隐去可识别的个人信息，并确保内容不涉及对具体企业或个人的负面指向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">AI生成的画面会不会影响角色统一感？</button>
+          <div class="faq-a"><p>我们在企划阶段就会锁定角色参考图与造型规范，分镜生成后由美术岗复核，跨集一致性是目前最受重视的质检项之一。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">上线后可以获得哪些数据反馈？</button>
+          <div class="faq-a"><p>创作者可以看到分集播放、完播曲线与评论关键词分布，平台会据此给出下一集的节奏与选题建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何联系平台提交选题？</button>
+          <div class="faq-a"><p>可通过页面底部的订阅入口留下邮箱，我们会在三个工作日内回复，并附上当期选题需求清单。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="sub-title">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="sub-title">订阅都市丽人短剧周报</h2>
+          <p>每周一上午收到AI短剧都市丽人的新作点评、选题方向与制作经验，内容不长，但足够具体。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="留下你的邮箱地址" required>
+          <button type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="logo"><span class="dot" aria-hidden="true"></span>AI短剧都市丽人</span>
+        <p>聚焦女性职场与情感的AI短剧内容平台，把都市丽人的真实处境写成三分钟的故事。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#works">热门作品</a></li>
+          <li><a href="#analysis">题材解析</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#news">行业资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>创作支持</h3>
+        <ul>
+          <li><a href="#process">剧本磨稿规范</a></li>
+          <li><a href="#faq">创作者问答</a></li>
+          <li><a href="#sub-title">周报订阅</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>内容合作：hello@example-ai-drama.cn</li>
+          <li>选题投稿：submit@example-ai-drama.cn</li>
+          <li>服务时间：周一至周五 10:00–19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 AI短剧都市丽人 · 都市丽人短剧内容与制作服务平台</span>
+      <span>本页内容为平台原创整理，引用请注明来源</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button class="float-btn" type="button" id="copyLink" aria-label="复制本页链接" title="复制链接">🔗</button>
+  <button class="float-btn" type="button" id="topBtn" aria-label="回到页面顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var countTip = document.getElementById('countTip');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function filterCards(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(',');
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.classList.toggle('hide', !show);
+      if(show) visible++;
+    });
+    countTip.textContent = '共显示 ' + visible + ' 部作品';
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = btn.getAttribute('data-tag');
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      filterCards();
+    });
+  });
+  searchInput.addEventListener('input', filterCards);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      filterCards();
+      showToast('已按关键词筛选作品');
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.heart').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var numEl = btn.querySelector('.num');
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        numEl.textContent = base;
+        btn.innerHTML = '♡ <span class="num">' + base + '</span>';
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        var next = base + 1;
+        btn.innerHTML = '♥ <span class="num">' + next + '</span>';
+        showToast('已点赞，感谢支持');
+      }
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.bookmark').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏夹');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item && other.classList.contains('open')){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏');
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareTop').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+    }else{
+      showToast('分享到：微信 / 微博 / 小红书，当前页面链接可直接发送');
+    }
+  });
+
+  /* 回到顶部 */
+  document.getElementById('topBtn').addEventListener('click', function(){
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  });
+
+  /* 订阅表单 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('subEmail');
+    var val = (input.value || '').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      showToast('请输入有效的邮箱地址');
+      input.focus();
+      return;
+    }
+    showToast('订阅成功，第一份周报将在周一发送');
+    input.value = '';
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin: '-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
