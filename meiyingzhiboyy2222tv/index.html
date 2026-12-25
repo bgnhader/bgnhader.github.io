@@ -1,0 +1,750 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>魅影直播yy2222tv_魅影直播平台_魅影直播入口指南</title>
+<meta name="description" content="魅影直播yy2222tv是一个面向娱乐直播爱好者的品牌官网，提供频道导览、主播推荐、活动日程与使用指南，帮助你快速了解魅影直播并找到喜欢的直播内容。">
+<meta name="keywords" content="魅影直播yy2222tv,魅影直播,魅影直播平台,魅影直播入口">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="魅影直播yy2222tv_魅影直播平台_魅影直播入口指南">
+<meta property="og:description" content="魅影直播yy2222tv品牌官网：频道导览、主播推荐、活动日程与使用指南一站式呈现。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.yy2222tv.example/">
+<style>
+  :root{
+    --brand:#3b4ff0;
+    --brand-deep:#22297a;
+    --accent:#00c2b2;
+    --accent-soft:#e2faf7;
+    --ink:#1b1f33;
+    --ink-soft:#4b526b;
+    --line:#dfe3f0;
+    --bg:#f4f6fd;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(27,31,51,.08);
+    --shadow-hover:0 18px 44px rgba(59,79,240,.18);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus-visible{text-decoration:underline;outline-offset:3px;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+  .wrap{width:min(1180px,92vw);margin-inline:auto;}
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{
+    font-size:1.32rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);
+    display:flex;align-items:center;gap:.5rem;text-decoration:none;
+  }
+  .logo:hover{text-decoration:none;}
+  .logo .dot{
+    width:2.1rem;height:2.1rem;border-radius:10px;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:900;
+    box-shadow:0 6px 16px rgba(59,79,240,.32);
+  }
+  nav.main ul{display:flex;list-style:none;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+  nav.main a{
+    display:block;padding:.5rem .85rem;border-radius:10px;
+    color:var(--ink-soft);font-weight:600;font-size:.95rem;text-decoration:none;
+    transition:background .2s,color .2s,transform .2s;
+  }
+  nav.main a:hover{background:var(--accent-soft);color:var(--brand-deep);text-decoration:none;transform:translateY(-1px);}
+  .nav-toggle{
+    display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+    padding:.55rem .9rem;font-size:.95rem;font-weight:700;cursor:pointer;
+  }
+  .hero{
+    background:
+      radial-gradient(circle at 12% 18%,rgba(0,194,178,.22),transparent 42%),
+      radial-gradient(circle at 85% 8%,rgba(59,79,240,.24),transparent 46%),
+      linear-gradient(160deg,#eef1ff 0%,#f7fbff 62%,#e9fbf8 100%);
+    padding:clamp(2.2rem,6vw,4.6rem) 0 clamp(2.4rem,6vw,4.4rem);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.45rem;
+    background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+    padding:.34rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.4px;
+    box-shadow:var(--shadow);
+  }
+  h1{font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.28;margin:.9rem 0 .9rem;letter-spacing:.5px;}
+  h1 .hl{color:var(--brand);}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:44rem;margin:0 0 1.5rem;}
+  .cta-row{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.1rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    padding:.78rem 1.5rem;border-radius:12px;font-weight:700;cursor:pointer;
+    border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+    font-size:.98rem;text-decoration:none;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(59,79,240,.28);}
+  .btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;color:#fff;}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+  .btn-ghost:hover{background:var(--accent-soft);transform:translateY(-2px);text-decoration:none;color:var(--brand-deep);}
+  .hero-figure{
+    border-radius:22px;overflow:hidden;box-shadow:var(--shadow-hover);
+    border:1px solid var(--line);background:#fff;
+  }
+  .hero-figure figcaption{
+    padding:.7rem 1rem;font-size:.85rem;color:var(--ink-soft);background:#fff;border-top:1px solid var(--line);
+  }
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1.4rem;}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem .9rem;text-align:center;box-shadow:var(--shadow);}
+  .stat b{display:block;font-size:1.3rem;color:var(--brand);line-height:1.3;}
+  .stat span{font-size:.8rem;color:var(--ink-soft);}
+  section{padding:clamp(2.4rem,6vw,4.2rem) 0;}
+  .sec-head{max-width:52rem;margin-bottom:1.8rem;}
+  h2{font-size:clamp(1.4rem,2.8vw,2rem);line-height:1.35;margin:0 0 .6rem;}
+  h2 .tag{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1px;color:var(--accent);text-transform:uppercase;margin-bottom:.35rem;}
+  .sec-head p{color:var(--ink-soft);margin:0;}
+  h3{font-size:1.1rem;margin:0 0 .5rem;}
+  .cards{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.25rem;box-shadow:var(--shadow);
+    transition:transform .25s,box-shadow .25s,border-color .25s;
+    position:relative;overflow:hidden;
+  }
+  .card::after{
+    content:"";position:absolute;inset:0 auto auto 0;width:100%;height:4px;
+    background:linear-gradient(90deg,var(--brand),var(--accent));opacity:0;transition:opacity .25s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c8cffa;}
+  .card:hover::after{opacity:1;}
+  .card p{color:var(--ink-soft);margin:.2rem 0 .8rem;font-size:.95rem;}
+  .icon-line{display:flex;align-items:center;gap:.55rem;margin-bottom:.5rem;}
+  .icon-badge{
+    width:2.2rem;height:2.2rem;border-radius:10px;display:grid;place-items:center;
+    background:var(--accent-soft);color:var(--brand-deep);font-weight:900;font-size:1rem;flex:0 0 auto;
+  }
+  .filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+  .search-box{
+    display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+    border-radius:12px;padding:.5rem .9rem;min-width:min(300px,100%);box-shadow:var(--shadow);
+  }
+  .search-box input{border:0;outline:0;font-size:.95rem;flex:1;background:transparent;color:var(--ink);font-family:inherit;}
+  .chip{
+    background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem .95rem;
+    font-size:.87rem;font-weight:700;color:var(--ink-soft);cursor:pointer;
+    transition:background .2s,color .2s,border-color .2s,transform .2s;font-family:inherit;
+  }
+  .chip:hover{transform:translateY(-1px);border-color:var(--brand);color:var(--brand);}
+  .chip[aria-pressed="true"],.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .host{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+    display:flex;flex-direction:column;
+  }
+  .host:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+  .host .thumb{aspect-ratio:16/10;overflow:hidden;background:#e9ecfb;}
+  .host .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+  .host:hover .thumb img{transform:scale(1.06);}
+  .host-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.35rem;flex:1;}
+  .host-body h3{margin:0;}
+  .host-meta{font-size:.83rem;color:var(--brand);font-weight:700;letter-spacing:.3px;}
+  .host-body p{margin:.2rem 0 0;color:var(--ink-soft);font-size:.93rem;}
+  .host-actions{display:flex;gap:.5rem;margin-top:.85rem;flex-wrap:wrap;}
+  .mini-btn{
+    border:1px solid var(--line);background:#fff;border-radius:10px;padding:.42rem .8rem;
+    font-size:.85rem;font-weight:700;color:var(--ink-soft);cursor:pointer;font-family:inherit;
+    transition:all .2s;
+  }
+  .mini-btn:hover{border-color:var(--brand);color:var(--brand);}
+  .mini-btn.on{background:var(--accent-soft);border-color:var(--accent);color:var(--brand-deep);}
+  .empty-note{
+    display:none;background:#fff;border:1px dashed var(--brand);border-radius:14px;
+    padding:1.2rem;text-align:center;color:var(--ink-soft);font-weight:600;
+  }
+  .split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:start;}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);}
+  .timeline{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.9rem;}
+  .timeline li{
+    display:grid;grid-template-columns:auto 1fr;gap:.85rem;align-items:start;
+    padding:.85rem .9rem;border:1px solid var(--line);border-radius:12px;background:#fbfcff;
+    transition:border-color .2s,background .2s;
+  }
+  .timeline li:hover{border-color:var(--brand);background:#f4f7ff;}
+  .timeline .when{
+    font-size:.8rem;font-weight:800;color:var(--brand-deep);background:var(--accent-soft);
+    border-radius:8px;padding:.25rem .55rem;white-space:nowrap;
+  }
+  .timeline .what strong{display:block;font-size:.97rem;}
+  .timeline .what span{font-size:.87rem;color:var(--ink-soft);}
+  .quote{
+    background:linear-gradient(140deg,var(--brand-deep),var(--brand));
+    color:#fff;border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow-hover);
+  }
+  .quote h3{color:#fff;}
+  .quote p{color:rgba(255,255,255,.9);font-size:.95rem;}
+  .quote .kv{display:flex;justify-content:space-between;gap:1rem;border-top:1px solid rgba(255,255,255,.25);padding-top:.7rem;margin-top:.7rem;font-size:.9rem;}
+  details.faq{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;
+    margin-bottom:.7rem;box-shadow:var(--shadow);transition:border-color .2s;
+  }
+  details.faq[open]{border-color:var(--brand);}
+  details.faq summary{
+    cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  details.faq summary::-webkit-details-marker{display:none;}
+  details.faq summary::after{content:"+";font-size:1.25rem;color:var(--brand);font-weight:800;transition:transform .25s;}
+  details.faq[open] summary::after{transform:rotate(45deg);}
+  details.faq p{color:var(--ink-soft);font-size:.94rem;margin:0 0 1rem;}
+  footer.site{
+    background:var(--brand-deep);color:#dfe3f8;padding:2.4rem 0 1.4rem;margin-top:1rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+  footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+  footer.site ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.45rem;}
+  footer.site a{color:#c9d0f6;font-size:.9rem;}
+  footer.site a:hover{color:#fff;}
+  footer.site p{font-size:.9rem;color:#c9d0f6;}
+  .copy-line{border-top:1px solid rgba(255,255,255,.18);margin-top:1.6rem;padding-top:1rem;font-size:.83rem;color:#b8c0ee;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;
+    background:var(--brand);color:#fff;border:0;border-radius:12px;
+    width:3rem;height:3rem;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-hover);
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{transform:translateY(-3px);}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .likes-num{font-variant-numeric:tabular-nums;}
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .split{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-flex;}
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      padding:.6rem .6rem 1rem;box-shadow:var(--shadow);
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:.15rem;}
+    nav.main a{padding:.7rem .8rem;}
+    .stats{grid-template-columns:repeat(3,1fr);}
+    .stat b{font-size:1.08rem;}
+    .foot-grid{grid-template-columns:1fr;}
+    body{font-size:.98rem;}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.yy2222tv.example/#website",
+      "name":"魅影直播yy2222tv",
+      "url":"https://www.yy2222tv.example/",
+      "inLanguage":"zh-CN",
+      "description":"魅影直播yy2222tv品牌官网，聚合频道导览、主播推荐、活动日程与使用指南。"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.yy2222tv.example/#org",
+      "name":"魅影直播yy2222tv",
+      "url":"https://www.yy2222tv.example/",
+      "areaServed":"CN",
+      "foundingDate":"2019-06-18",
+      "description":"魅影直播yy2222tv专注于娱乐直播内容运营与技术体验优化。"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://www.yy2222tv.example/#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"魅影直播yy2222tv是什么？","acceptedAnswer":{"@type":"Answer","text":"魅影直播yy2222tv是娱乐直播内容聚合与体验服务平台，提供频道导览、主播推荐、活动日程与新手引导。"}},
+        {"@type":"Question","name":"如何找到适合自己的魅影直播频道？","acceptedAnswer":{"@type":"Answer","text":"可通过页面内的分类筛选与关键词搜索，按音乐、舞蹈、游戏、聊天等类型快速定位频道。"}},
+        {"@type":"Question","name":"魅影直播yy2222tv适合什么时间观看？","acceptedAnswer":{"@type":"Answer","text":"平台日均在晚间八点至十一点呈现内容高峰，音乐与聊天类频道白天也有稳定内容。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="dot">魅</span>魅影直播yy2222tv</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">平台概况</a></li>
+        <li><a href="#channels">频道导览</a></li>
+        <li><a href="#hosts">主播推荐</a></li>
+        <li><a href="#schedule">活动日程</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">◆ 娱乐直播 · 内容导览 · 体验指南</span>
+        <h1>魅影直播yy2222tv，<span class="hl">让每一场直播都有回响</span></h1>
+        <p class="lead">魅影直播yy2222tv自2019年上线以来，围绕音乐、舞蹈、游戏、聊天四大内容方向持续运营。这里汇集了频道索引、主播档案、活动日程与观看指引，帮助新老观众在几分钟内找到值得停留的直播间。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#channels">进入频道导览</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>120+</b><span>在册频道</span></div>
+          <div class="stat"><b>9.6</b><span>观众满意度</span></div>
+          <div class="stat"><b>24h</b><span>内容在线</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=1200&q=70" alt="魅影直播yy2222tv演播室内的调音台与灯光设备" loading="eager" width="1200" height="750">
+        <figcaption>魅影直播yy2222tv演播室现场：专业声学处理与灯光布置，为音乐类频道提供稳定直播环境。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">About</span>
+        <h2>关于魅影直播yy2222tv：把内容做厚，把体验做顺</h2>
+        <p>魅影直播yy2222tv定位为娱乐直播内容服务平台，围绕内容质量、互动氛围与观看体验三条主线展开运营。平台不追求频道数量的堆砌，而是对每个入驻频道实行内容审核与体验抽检，确保观众打开页面时看到的是清晰、稳定、有节奏的直播内容。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon-line"><span class="icon-badge">内</span><h3>内容分层运营</h3></div>
+          <p>音乐、舞蹈、游戏、聊天四大类目采用独立策划，每个类目配备专属运营小组，按周调整选题与推荐位，避免内容同质化。</p>
+        </article>
+        <article class="card">
+          <div class="icon-line"><span class="icon-badge">稳</span><h3>稳定播放体验</h3></div>
+          <p>魅影直播yy2222tv采用多节点调度与自适应码率方案，在弱网环境下自动降码保连续，减少卡顿对观看节奏的打断。</p>
+        </article>
+        <article class="card">
+          <div class="icon-line"><span class="icon-badge">护</span><h3>互动环境治理</h3></div>
+          <p>弹幕与评论区实行实时词表过滤加人工复核，对恶意刷屏、诱导引流行为按规则处理，维护主播与观众的交流秩序。</p>
+        </article>
+        <article class="card">
+          <div class="icon-line"><span class="icon-badge">引</span><h3>新手引导体系</h3></div>
+          <p>面向首次访问的观众提供三步引导：选类目、看档案、进直播间。页面内的使用指南同步说明筛选、收藏与日程提醒的具体操作。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="channels" style="background:linear-gradient(180deg,#ffffff,#f6f8ff)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Channels</span>
+        <h2>频道导览：按兴趣筛选，快速抵达</h2>
+        <p>使用分类标签与关键词搜索组合筛选，可以直接定位到你想看的频道类型。输入“民谣”“街舞”“解谜”等词，页面会实时过滤下方列表。</p>
+      </div>
+
+      <div class="filters" role="search">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label class="sr-only" for="kwSearch" style="position:absolute;left:-9999px">搜索频道</label>
+          <input id="kwSearch" type="search" placeholder="搜索频道关键词，如 音乐 / 舞蹈 / 游戏" autocomplete="off">
+        </div>
+        <button class="chip active" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="music" aria-pressed="false">音乐</button>
+        <button class="chip" data-cat="dance" aria-pressed="false">舞蹈</button>
+        <button class="chip" data-cat="game" aria-pressed="false">游戏</button>
+        <button class="chip" data-cat="talk" aria-pressed="false">聊天</button>
+      </div>
+
+      <div class="cards" id="channelList">
+
+        <article class="host" data-cat="music" data-keys="音乐 民谣 现场 吉他 弹唱">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=70" alt="魅影直播yy2222tv音乐频道主播在麦克风前弹唱民谣" loading="lazy" width="800" height="500"></div>
+          <div class="host-body">
+            <span class="host-meta">音乐 · 每晚 20:00</span>
+            <h3>夜色民谣现场</h3>
+            <p>不插电吉他弹唱与听众点歌，曲目以民谣与经典流行改编为主，适合下班后安静聆听。</p>
+            <div class="host-actions">
+              <button class="mini-btn like-btn" data-name="夜色民谣现场">👍 点赞 <span class="likes-num">86</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="host" data-cat="dance" data-keys="舞蹈 街舞 排练 舞台 编舞">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=800&q=70" alt="魅影直播yy2222tv舞蹈频道街舞排练现场" loading="lazy" width="800" height="500"></div>
+          <div class="host-body">
+            <span class="host-meta">舞蹈 · 每周三、五 21:00</span>
+            <h3>街舞排练厅</h3>
+            <p>编舞拆解与双机位跟拍，每场留出十五分钟做动作慢放教学，适合想学基础动作的观众。</p>
+            <div class="host-actions">
+              <button class="mini-btn like-btn" data-name="街舞排练厅">👍 点赞 <span class="likes-num">124</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="host" data-cat="game" data-keys="游戏 解谜 竞技 开黑 攻略">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=70" alt="魅影直播yy2222tv游戏频道主播使用手柄进行解谜游戏" loading="lazy" width="800" height="500"></div>
+          <div class="host-body">
+            <span class="host-meta">游戏 · 每日 19:30</span>
+            <h3>解谜地图工坊</h3>
+            <p>以合作解谜与剧情向游戏为主，弹幕可参与路线投票，结束后整理当天的通关要点。</p>
+            <div class="host-actions">
+              <button class="mini-btn like-btn" data-name="解谜地图工坊">👍 点赞 <span class="likes-num">97</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="host" data-cat="talk" data-keys="聊天 深夜 电台 情感 陪伴">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=800&q=70" alt="魅影直播yy2222tv聊天频道主播佩戴耳机进行深夜电台直播" loading="lazy" width="800" height="500"></div>
+          <div class="host-body">
+            <span class="host-meta">聊天 · 每日 22:00</span>
+            <h3>深夜电台来信</h3>
+            <p>读信与轻音乐搭配的陪伴型内容，话题围绕城市生活与通勤日常，节奏舒缓不喧闹。</p>
+            <div class="host-actions">
+              <button class="mini-btn like-btn" data-name="深夜电台来信">👍 点赞 <span class="likes-num">153</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="host" data-cat="music" data-keys="音乐 乐队 器乐 合奏 爵士">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=70" alt="魅影直播yy2222tv爵士乐队在舞台上合奏" loading="lazy" width="800" height="500"></div>
+          <div class="host-body">
+            <span class="host-meta">音乐 · 每周六 20:30</span>
+            <h3>周末爵士小馆</h3>
+            <p>小编制乐队现场，萨克斯与钢琴对话段落较多，演出间隙会介绍曲目背景与编曲思路。</p>
+            <div class="host-actions">
+              <button class="mini-btn like-btn" data-name="周末爵士小馆">👍 点赞 <span class="likes-num">78</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="host" data-cat="talk" data-keys="聊天 读书 分享 手作 生活">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521584907936-2a2f8b6b3c86?auto=format&fit=crop&w=800&q=70" alt="魅影直播yy2222tv生活方式频道主播在书桌前做手作分享" loading="lazy" width="800" height="500"></div>
+          <div class="host-body">
+            <span class="host-meta">聊天 · 每周日 15:00</span>
+            <h3>午后手作书桌</h3>
+            <p>边做手工边聊阅读，镜头近距离展示材料与步骤，观众可同步提问材料替代方案。</p>
+            <div class="host-actions">
+              <button class="mini-btn like-btn" data-name="午后手作书桌">👍 点赞 <span class="likes-num">64</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配到相关频道，试试更换关键词或切换分类标签。</p>
+    </div>
+  </section>
+
+  <section id="hosts">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="sec-head">
+            <span class="tag">Hosts</span>
+            <h2>主播推荐：把时间花在值得的频道上</h2>
+            <p>魅影直播yy2222tv每周更新一次推荐名单，参考指标包括内容完成度、互动质量与观众停留时长。被推荐的主播通常具备稳定的开播节奏与清晰的栏目设计。</p>
+          </div>
+          <div class="panel">
+            <h3>本周重点频道点评</h3>
+            <p style="color:var(--ink-soft)">「夜色民谣现场」本周把点歌环节提前到开场十分钟，观众参与度明显提升；「解谜地图工坊」新增了双人协作路线，弹幕投票的权重从三成提高到五成，实际观感更像一场共同推演的桌面游戏；「深夜电台来信」调整了背景音乐音量曲线，人声清晰度改善，长时间收听不易疲劳。</p>
+            <p style="color:var(--ink-soft)">从内容节奏看，魅影直播yy2222tv的推荐逻辑更偏向“栏目化”而非“事件化”：稳定的开场方式、可预期的内容段落，让观众能从任意时间点切入而不丢失上下文。</p>
+            <div class="cta-row" style="margin-top:1rem">
+              <button class="btn btn-primary" id="shareBtn">分享本页</button>
+              <button class="btn btn-ghost" id="copyBtn">复制链接</button>
+            </div>
+          </div>
+        </div>
+        <aside class="quote">
+          <h3>编辑视角</h3>
+          <p>“做直播内容，最难的不是开场三分钟的热闹，而是半小时后观众仍然愿意留下。魅影直播yy2222tv在频道选择页上给出的信息，恰恰是为了让观众在进入之前就知道自己能获得什么。”</p>
+          <div class="kv"><span>内容编辑部</span><span>2026 年 12 月</span></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" style="background:linear-gradient(180deg,#f6f8ff,#ffffff)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Schedule</span>
+        <h2>活动日程：这一周的魅影直播安排</h2>
+        <p>以下日程由魅影直播yy2222tv内容组统一编排，具体时间以当日页面公告为准。收藏过的频道会在日程卡片上显示标记。</p>
+      </div>
+      <div class="cards">
+        <div class="panel" style="box-shadow:var(--shadow)">
+          <h3>本周直播安排</h3>
+          <ul class="timeline">
+            <li><span class="when">周一 19:30</span><span class="what"><strong>解谜地图工坊 · 双人协作篇</strong><span>新路线首次开放，弹幕可投票选择分支。</span></span></li>
+            <li><span class="when">周三 21:00</span><span class="what"><strong>街舞排练厅 · 基础律动课</strong><span>八拍拆解加慢放回看，附动作要点总结。</span></span></li>
+            <li><span class="when">周五 20:00</span><span class="what"><strong>夜色民谣现场 · 点歌特辑</strong><span>开放半小时点歌时段，曲目提前一天征集。</span></span></li>
+            <li><span class="when">周六 20:30</span><span class="what"><strong>周末爵士小馆 · 冬季专场</strong><span>小编制合奏，含一段即兴对谈。</span></span></li>
+            <li><span class="when">周日 15:00</span><span class="what"><strong>午后手作书桌 · 材料互换</strong><span>观众可分享替代材料，边做边聊。</span></span></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>近期内容动态</h3>
+          <ul class="timeline">
+            <li><span class="when">12/22</span><span class="what"><strong>音乐类目曲库更新</strong><span>新增四季主题歌单，支持按情绪筛选。</span></span></li>
+            <li><span class="when">12/20</span><span class="what"><strong>互动体验优化</strong><span>收藏夹同步速度提升，跨设备切换更顺畅。</span></span></li>
+            <li><span class="when">12/18</span><span class="what"><strong>新人引导上线</strong><span>三步引导流程覆盖频道筛选与日程提醒。</span></span></li>
+            <li><span class="when">12/16</span><span class="what"><strong>游戏类目赛程公布</strong><span>冬季合作赛报名开启，频道内可直接生成赛程。</span></span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Guide</span>
+        <h2>使用指南：三步完成一次顺畅的观看</h2>
+        <p>魅影直播yy2222tv的页面设计尽量降低操作成本，以下三步覆盖大部分新观众的常见问题。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon-line"><span class="icon-badge">1</span><h3>选分类或搜索</h3></div>
+          <p>先在上方选择音乐、舞蹈、游戏或聊天，或直接输入关键词。列表会即时过滤，不需要刷新页面。</p>
+        </article>
+        <article class="card">
+          <div class="icon-line"><span class="icon-badge">2</span><h3>看频道档案</h3></div>
+          <p>点开频道卡片可以查看开播时间、内容形式与适合的观看节奏，帮助你判断是否与自己的时间匹配。</p>
+        </article>
+        <article class="card">
+          <div class="icon-line"><span class="icon-badge">3</span><h3>收藏并设置提醒</h3></div>
+          <p>点亮收藏后，活动日程区会标记对应频道。想回看时从收藏夹进入，无需重新搜索。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:linear-gradient(180deg,#ffffff,#f6f8ff)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于魅影直播yy2222tv的访问、内容与收藏功能，这里整理了最常被问到的问题。</p>
+      </div>
+
+      <details class="faq" open>
+        <summary>魅影直播yy2222tv是什么？</summary>
+        <p>魅影直播yy2222tv是娱乐直播内容服务平台，围绕音乐、舞蹈、游戏、聊天四个方向组织频道。它在页面层面提供频道导览、主播档案、活动日程与使用指南，帮助观众高效找到合适的内容。</p>
+      </details>
+      <details class="faq">
+        <summary>如何找到适合自己的魅影直播频道？</summary>
+        <p>进入“频道导览”区域后，先用分类标签缩小范围，再用关键词搜索进一步过滤。比如输入“民谣”会筛出相关的音乐频道，输入“解谜”会定位到游戏类目中的相应频道。筛选结果会实时更新，并在没有匹配项时给出提示。</p>
+      </details>
+      <details class="faq">
+        <summary>魅影直播yy2222tv适合什么时间观看？</summary>
+        <p>晚间二十点至二十三点是魅影直播yy2222tv的内容高峰，音乐与游戏类频道集中开播。白天则有聊天与生活方式类内容在线，午休和周末下午也有稳定场次。</p>
+      </details>
+      <details class="faq">
+        <summary>收藏功能有什么作用？</summary>
+        <p>点亮频道卡片上的收藏按钮后，按钮会切换为已收藏状态。收藏记录用于标记你关心的频道，便于在活动日程中对照开播时间，避免错过重点场次。</p>
+      </details>
+      <details class="faq">
+        <summary>页面上的活动日程是固定的吗？</summary>
+        <p>日程由魅影直播yy2222tv内容组每周编排，遇到内容调整会在临近场次时更新。建议以页面当日展示为准，并配合收藏功能关注重点频道。</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top" style="color:#fff"><span class="dot">魅</span>魅影直播yy2222tv</a>
+        <p>魅影直播yy2222tv品牌官方网站，聚合频道导览、主播推荐、活动日程与使用指南，为娱乐直播观众提供清晰的内容入口。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">平台概况</a></li>
+          <li><a href="#channels">频道导览</a></li>
+          <li><a href="#hosts">主播推荐</a></li>
+          <li><a href="#schedule">活动日程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与说明</h4>
+        <ul>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy-line">
+      <span>© 2026 魅影直播yy2222tv · 娱乐直播内容服务平台</span>
+      <span>页面内容仅作频道导览与观看参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 频道筛选
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var list = document.getElementById('channelList');
+  var items = Array.prototype.slice.call(list.querySelectorAll('.host'));
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('kwSearch');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(item){
+      var cat = item.getAttribute('data-cat');
+      var keys = (item.getAttribute('data-keys') || '').toLowerCase();
+      var text = (item.textContent || '').toLowerCase();
+      var catOk = (currentCat === 'all') || (cat === currentCat);
+      var kwOk = (!kw) || keys.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var pass = catOk && kwOk;
+      item.style.display = pass ? '' : 'none';
+      if(pass) shown++;
+    });
+    emptyNote.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.likes-num');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('on')){
+        numEl.textContent = String(n - 1);
+        btn.classList.remove('on');
+        btn.innerHTML = '👍 点赞 <span class="likes-num">' + (n - 1) + '</span>';
+      } else {
+        numEl.textContent = String(n + 1);
+        btn.classList.add('on');
+        btn.innerHTML = '👍 已赞 <span class="likes-num">' + (n + 1) + '</span>';
+        showToast('已为「' + btn.getAttribute('data-name') + '」点赞');
+      }
+    });
+  });
+
+  // 收藏状态切换
+  Array.prototype.forEach.call(document.querySelectorAll('.fav-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏，可在活动日程中查看对应安排' : '已取消收藏');
+    });
+  });
+
+  // Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  // 分享
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var text = '魅影直播yy2222tv｜频道导览、主播推荐与活动日程';
+    if(navigator.share){
+      navigator.share({title:'魅影直播yy2222tv', text:text, url:location.href}).catch(function(){});
+    } else {
+      showToast('可复制链接后分享给好友');
+    }
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
