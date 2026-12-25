@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暴走永久爆料github_开源黑料追踪_社区爆料仓库</title>
+<meta name="description" content="暴走永久爆料github是专注开源社区事件追踪的爆料仓库，收录项目风险、版本争议与维护者动态，提供标签检索、要点速览与社区评论。">
+<meta name="keywords" content="暴走永久爆料github,开源爆料,社区事件,版本争议,项目风险">
+<meta name="theme-color" content="#0f2a3d">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "暴走永久爆料github",
+  "url": "https://example.com/",
+  "description": "暴走永久爆料github是专注开源社区事件追踪的爆料仓库，收录项目风险、版本争议与维护者动态。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "暴走永久爆料github",
+    "url": "https://example.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#0f2a3d;
+  --ink-2:#1c3f57;
+  --accent:#e0523c;
+  --accent-2:#f2a63b;
+  --paper:#f4f7f9;
+  --card:#ffffff;
+  --line:#d7e1e8;
+  --muted:#5b7488;
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--ink-2);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(15,42,61,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  color:#fff;font-weight:800;font-size:clamp(1rem,1.6vw,1.22rem);letter-spacing:.3px;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block;box-shadow:0 0 0 4px rgba(224,82,60,.25);}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:9px;padding:.35rem .7rem;font-size:1rem;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.42rem .78rem;border-radius:9px;
+  color:#dcebf4;font-size:.94rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;}
+.main-nav a[aria-current="page"]{background:var(--accent);color:#fff;}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#eef6fa;
+  background:
+    radial-gradient(1100px 520px at 80% -10%,rgba(242,166,59,.30),transparent 60%),
+    radial-gradient(900px 500px at 5% 110%,rgba(224,82,60,.30),transparent 62%),
+    linear-gradient(150deg,#0f2a3d 0%,#173c53 55%,#1c4a63 100%);
+}
+.hero-inner{padding:clamp(2.4rem,6vw,4.6rem) 0;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center;}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.9rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.5px;}
+.hero h1 em{font-style:normal;color:var(--accent-2);}
+.hero p.lead{margin:0 0 1.5rem;color:#c9dde8;font-size:clamp(.98rem,1.3vw,1.1rem);max-width:44rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:11px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-size:.98rem;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,82,60,.34);}
+.btn-primary:hover{background:#c8412c;transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.38);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.hero-figure{border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.22);box-shadow:0 24px 50px rgba(0,0,0,.32);}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;margin-top:2rem;}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.85rem 1rem;}
+.stat b{display:block;font-size:clamp(1.15rem,2vw,1.5rem);color:var(--accent-2);line-height:1.3;}
+.stat small{color:#bcd4e2;font-size:.8rem;}
+/* sections */
+section{padding:clamp(2.2rem,5vw,4rem) 0;}
+.sec-head{max-width:52rem;margin-bottom:1.9rem;}
+.sec-head h2{font-size:clamp(1.32rem,2.4vw,1.85rem);margin:0 0 .6rem;}
+.sec-head p{margin:0;color:var(--muted);}
+.eyebrow{display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.16em;color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;}
+.alt{background:#eaf1f5;}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center;}
+.tab-btn{
+  padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.9rem;cursor:pointer;transition:all .2s;
+}
+.tab-btn:hover{border-color:var(--accent);color:var(--accent);}
+.tab-btn.active{background:var(--ink);border-color:var(--ink);color:#fff;}
+.search-box{position:relative;flex:1 1 260px;min-width:220px;}
+.search-box input{
+  width:100%;padding:.62rem .95rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.94rem;background:#fff;color:var(--ink);font-family:inherit;
+}
+.search-box input::placeholder{color:#8ba3b4;}
+.search-box input:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px rgba(224,82,60,.14);}
+.result-hint{font-size:.86rem;color:var(--muted);margin:0 0 1rem;}
+/* cards grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.15rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 34px rgba(15,42,61,.14);border-color:#c2d5e1;}
+.card .thumb{aspect-ratio:16/9;background:#dfe9ef;overflow:hidden;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;}
+.tag{font-size:.74rem;padding:.16rem .58rem;border-radius:999px;background:#eaf2f7;color:var(--ink-2);border:1px solid #d3e2ec;}
+.tag.tag-hot{background:#fdece8;color:#b83a24;border-color:#f6c9c0;}
+.card h3{margin:0;font-size:1.06rem;line-height:1.48;}
+.card p{margin:0;color:var(--muted);font-size:.9rem;}
+.card-foot{margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);display:flex;justify-content:space-between;align-items:center;gap:.6rem;font-size:.82rem;color:var(--muted);}
+.act-group{display:flex;gap:.35rem;align-items:center;}
+.act-btn{
+  background:transparent;border:1px solid var(--line);border-radius:8px;padding:.22rem .55rem;
+  font-size:.8rem;color:var(--muted);cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.act-btn:hover{border-color:var(--accent);color:var(--accent);}
+.act-btn.liked{background:#fdece8;border-color:#f2b6aa;color:#c8412c;font-weight:700;}
+.act-btn.saved{background:#eef6ff;border-color:#b7d3ee;color:#1c5c9c;font-weight:700;}
+/* split layout */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center;}
+.split img{border-radius:var(--radius);border:1px solid var(--line);box-shadow:0 14px 30px rgba(15,42,61,.13);}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+.checklist li{position:relative;padding-left:1.7rem;color:var(--ink-2);font-size:.95rem;}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.62rem;height:.62rem;border-radius:3px;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;}
+.step{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:1.1rem;}
+.step b{display:block;font-size:.78rem;letter-spacing:.14em;color:var(--accent);margin-bottom:.35rem;}
+.step h3{margin:.1rem 0 .4rem;font-size:1.02rem;}
+.step p{margin:0;font-size:.9rem;color:var(--muted);}
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:60rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:.95rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{background:#f2f7fa;}
+.faq-q .chev{transition:transform .25s;color:var(--accent);font-size:1.1rem;}
+.faq-item.open .faq-q .chev{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{padding-bottom:1rem;}
+.faq-a p{margin:0;color:var(--muted);font-size:.92rem;}
+/* footer */
+.site-footer{background:#0f2a3d;color:#b9d1de;padding:clamp(2rem,4vw,3rem) 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer p{margin:0 0 .6rem;font-size:.9rem;line-height:1.8;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem;}
+.site-footer a{color:#cfe1ec;font-size:.9rem;}
+.site-footer a:hover{color:var(--accent-2);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+/* toast + back */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,26px);
+  background:var(--ink);color:#fff;padding:.7rem 1.25rem;border-radius:10px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:all .28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--accent);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(224,82,60,.4);opacity:0;pointer-events:none;transition:all .28s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:#c8412c;}
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{position:absolute;top:100%;left:0;right:0;background:#123349;border-bottom:1px solid rgba(255,255,255,.14);display:none;padding:.6rem 4vw .9rem;}
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{padding:.6rem .7rem;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .grid{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr 1fr;gap:.6rem;}
+  .hero-actions .btn{width:100%;text-align:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>暴走永久爆料github</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="page">首页</a></li>
+        <li><a href="#repos">爆料仓库</a></li>
+        <li><a href="#radar">风险雷达</a></li>
+        <li><a href="#flow">爆料流程</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">加入社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>暴走永久爆料 github，让开源社区动态<em>一条不漏</em></h1>
+        <p class="lead">版本突变更、维护者更替、许可证调整、依赖供应链争议——我们把分散在提交记录、议题区与讨论帖里的线索整理成可检索的爆料档案，帮助团队在引入任何开源项目之前，先把风险看清楚。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#repos">查看最新爆料仓库</a>
+          <a class="btn btn-ghost" href="#faq">先看常见问答</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>1,286</b><small>累计收录事件</small></div>
+          <div class="stat"><b>742</b><small>跟进中的仓库</small></div>
+          <div class="stat"><b>96.4%</b><small>线索核验通过率</small></div>
+          <div class="stat"><b>24h</b><small>平均首发响应</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=900&q=70" alt="开发者夜间排查开源仓库提交记录与依赖风险" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="repos" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Buzou Leaks</span>
+        <h2>爆料仓库：按类型快速定位你要看的内容</h2>
+        <p>每一条爆料都标注了事件类型、影响的版本区间与当前状态。用标签或搜索框筛选，页面会即时反馈结果，帮你跳过无关信息。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="tab-btn active" data-filter="all">全部</button>
+        <button class="tab-btn" data-filter="supply">供应链</button>
+        <button class="tab-btn" data-filter="license">许可证</button>
+        <button class="tab-btn" data-filter="maintainer">维护者</button>
+        <button class="tab-btn" data-filter="breach">数据争议</button>
+        <div class="search-box">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px;">搜索爆料仓库</label>
+          <input id="searchInput" type="search" placeholder="搜索仓库名、事件或关键词…" autocomplete="off">
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint">共显示 6 条爆料</p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="supply">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=640&q=70" alt="依赖包与供应链节点的概念示意画面" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag tag-hot">供应链</span><span class="tag">高危</span></div>
+            <h3>构建脚本暗门：一条被低估的 postinstall 链路</h3>
+            <p>某工具链在安装阶段读取环境变量并外发，影响 3.x 至 4.2.x 共 7 个发布版本，建议锁定依赖来源。</p>
+            <div class="card-foot">
+              <span>2026-12-08 · 已核验</span>
+              <div class="act-group">
+                <button class="act-btn like-btn" data-count="128">👍 128</button>
+                <button class="act-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="license">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=640&q=70" alt="合同与许可证条款审阅场景" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">许可证</span><span class="tag">商用注意</span></div>
+            <h3>小版本里的许可条款改写，商用方需重新确认</h3>
+            <p>社区维护者在 2.8.0 版本将部分子模块改为附加限制条款，多个下游发行版已发出兼容性提醒。</p>
+            <div class="card-foot">
+              <span>2026-12-01 · 已核验</span>
+              <div class="act-group">
+                <button class="act-btn like-btn" data-count="86">👍 86</button>
+                <button class="act-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="maintainer">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=640&q=70" alt="开源项目维护团队协作讨论界面" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">维护者</span><span class="tag">权限变更</span></div>
+            <h3>账号权限突变：单仓 40 小时内三次强制推送</h3>
+            <p>仓库主分支历史被重写，两处签名校验失败的提交随后被撤回，社区已冻结自动合并策略。</p>
+            <div class="card-foot">
+              <span>2026-11-26 · 核验中</span>
+              <div class="act-group">
+                <button class="act-btn like-btn" data-count="214">👍 214</button>
+                <button class="act-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="breach">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=640&q=70" alt="数据日志与访问记录分析示意" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag tag-hot">数据争议</span><span class="tag">待定论</span></div>
+            <h3>遥测开关默认开启，隐私条款与实现不一致</h3>
+            <p>文档声明可选关闭，但客户端在首次启动即上报设备指纹。争议正在技术委员会讨论中。</p>
+            <div class="card-foot">
+              <span>2026-11-18 · 已核验</span>
+              <div class="act-group">
+                <button class="act-btn like-btn" data-count="173">👍 173</button>
+                <button class="act-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="supply">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=640&q=70" alt="全球网络节点与代码分发示意" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">供应链</span><span class="tag">镜像一致</span></div>
+            <h3>镜像源与官方校验和不一致，三小时内完成比对</h3>
+            <p>某镜像站同步延迟导致旧版本覆盖，社区给出校验脚本与回滚路径，影响范围已收敛。</p>
+            <div class="card-foot">
+              <span>2026-11-09 · 已核验</span>
+              <div class="act-group">
+                <button class="act-btn like-btn" data-count="57">👍 57</button>
+                <button class="act-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="maintainer">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=640&q=70" alt="代码评审与提交历史时间线界面" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">维护者</span><span class="tag">治理</span></div>
+            <h3>核心成员集体退出，治理结构重新洗牌</h3>
+            <p>六位长期维护者在一周内相继转让权限，保留席位与新加入团队之间就发布节奏产生分歧。</p>
+            <div class="card-foot">
+              <span>2026-10-30 · 已核验</span>
+              <div class="act-group">
+                <button class="act-btn like-btn" data-count="95">👍 95</button>
+                <button class="act-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="radar">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Risk Radar</span>
+        <h2>风险雷达：把零散线索变成可执行的判断</h2>
+        <p>开源风险很少来自单点。真正需要警惕的是三件事同时出现：发布节奏异常、权限结构变动、以及下游反馈沉默。我们把这三类信号放进同一张视图，让团队在评审会上有据可依。</p>
+        <ul class="checklist">
+          <li>发布频率与版本号跳跃偏离历史区间的项目，优先进入复核清单。</li>
+          <li>许可条款、贡献者协议与文档声明之间的差异，逐条对照留痕。</li>
+          <li>去重后的社区反馈量、撤回提交数与议题关闭时长，作为可信度权重。</li>
+          <li>所有结论标注证据来源与核验时间，避免旧爆料被误当新事件。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=760&q=70" alt="开源项目风险指标看板与版本趋势图表" loading="lazy" width="760" height="500">
+      </figure>
+    </div>
+  </section>
+
+  <section id="flow" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Workflow</span>
+        <h2>爆料如何被核验与沉淀</h2>
+        <p>每一条线索都经过登记、交叉比对、公开标注三个阶段。我们更在意结论的可复查性，而不是速度。以下流程适用于所有类型的仓库爆料。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <b>STEP 01</b>
+          <h3>线索登记</h3>
+          <p>接收提交哈希、议题编号、发布说明等原始材料，去除个人信息后建立独立档案编号。</p>
+        </article>
+        <article class="step">
+          <b>STEP 02</b>
+          <h3>交叉比对</h3>
+          <p>对照官方仓库、镜像站、发行版打包记录与下游公告，判断影响版本区间与传播路径。</p>
+        </article>
+        <article class="step">
+          <b>STEP 03</b>
+          <h3>公开标注</h3>
+          <p>给出状态标签与核验时间，标注证据缺口；若后续被推翻，保留原始记录并追加更正说明。</p>
+        </article>
+        <article class="step">
+          <b>STEP 04</b>
+          <h3>持续跟踪</h3>
+          <p>对跟进中的仓库按月复检，版本恢复后更新结论，避免长期误判影响引入决策。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问答</h2>
+        <p>关于爆料来源、核验标准与引用方式的高频问题，整理如下。点击问题即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">爆料内容来自哪里？<span class="chev">+</span></button>
+          <div class="faq-a"><p>公开仓库的提交历史、发布说明、议题讨论、下游发行版公告与第三方安全通报是主要来源。所有内容均为公开可查材料整理，不涉及非公开渠道。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">"核验中"和"已核验"有什么区别？<span class="chev">+</span></button>
+          <div class="faq-a"><p>已核验表示至少有两类独立来源可以互相印证，并标注了影响版本区间；核验中表示目前只有单一来源，结论仍可能被修正，使用前请自行复核。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">企业团队可以直接引用这些结论吗？<span class="chev">+</span></button>
+          <div class="faq-a"><p>可以作为初步筛查依据，但建议结合自身依赖树做二次验证。我们会在每条档案中保留证据链接，方便你按需回溯原始材料。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如果爆料有误，如何提出更正？<span class="chev">+</span></button>
+          <div class="faq-a"><p>你可以通过社区入口提交更正材料。我们会保留原始档案与更正说明，并在页面标注更新时间，不会直接删除历史记录。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=760&q=70" alt="开源社区成员围绕笔记本电脑交流爆料线索" loading="lazy" width="760" height="500">
+      </figure>
+      <div>
+        <span class="eyebrow">Join Us</span>
+        <h2>加入社区，一起把线索核实清楚</h2>
+        <p>无论你是维护者、法务、安全工程师还是刚入门的使用者，都可以参与爆料核验、标签整理和档案复检。每一条被更正的记录，都会让这个社区更值得信任。</p>
+        <ul class="checklist">
+          <li>提交线索时附上可公开访问的证据链接，便于交叉比对。</li>
+          <li>参与讨论时避免人身攻击，聚焦行为、版本与事实。</li>
+          <li>转发结论时带上核验时间，避免旧内容被误当新事件。</li>
+        </ul>
+        <p style="margin-top:1.3rem;">
+          <button class="btn btn-primary" id="copyLink">复制本页链接分享</button>
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>暴走永久爆料github</h4>
+      <p>一个面向开发团队的开源事件与风险档案库，持续收录版本争议、许可证变更、维护者动态与供应链线索，帮助你把引入决策建立在可复查的事实之上。</p>
+    </div>
+    <div>
+      <h4>站内导航</h4>
+      <ul>
+        <li><a href="#repos">爆料仓库列表</a></li>
+        <li><a href="#radar">风险雷达</a></li>
+        <li><a href="#flow">核验流程</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>参与方式</h4>
+      <ul>
+        <li><a href="#contact">提交爆料线索</a></li>
+        <li><a href="#contact">申请更正说明</a></li>
+        <li><a href="#contact">参与档案复检</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 暴走永久爆料github · 内容均来自公开材料整理</span>
+    <span>更新日期：2026-12-24</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var tabs = document.querySelectorAll('.tab-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var resultHint = document.getElementById('resultHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = card.textContent.toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultHint.textContent = '共显示 ' + visible + ' 条爆料' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '');
+  }
+
+  tabs.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tabs.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n -= 1;
+      } else {
+        btn.classList.add('liked');
+        n += 1;
+        showToast('已点赞这条爆料');
+      }
+      btn.dataset.count = n;
+      btn.textContent = '👍 ' + n;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给同事');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏');
+      });
+    } else {
+      showToast('当前环境不支持一键复制，请手动复制地址栏');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
